@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Name fun. -->
+        <EditText
+            android:id="@+id/etCountryName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Country name." />
+
+        <!-- From which city ? -->
+        <EditText
+            android:id="@+id/etFromCity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="From city" />
+
+        <!-- To Which city ? -->
+        <EditText
+            android:id="@+id/etToCity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="To city" />
+
+        <!-- Date (We use DatePicker) -->
+        <EditText
+            android:id="@+id/etTravelDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Select travel date"
+            android:focusable="false"
+            android:clickable="true" />
+
+        <!-- Travel type -->
+        <RadioGroup
+            android:id="@+id/rgTravelType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbPlane"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Plane" />
+
+            <RadioButton
+                android:id="@+id/rbBus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bus" />
+
+            <RadioButton
+                android:id="@+id/rbTrain"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Train" />
+        </RadioGroup>
+
+        <CheckBox
+            android:id="@+id/cbRoundTrip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Round trip" />
+
+        <!-- Hotel included -->
+        <Switch
+            android:id="@+id/swIncludeHotel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Include hotel stay" />
+
+        <!-- The Price -->
+        <EditText
+            android:id="@+id/etPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Price in $"
+            android:inputType="numberDecimal" />
+
+        <!-- Notes: -->
+        <EditText
+            android:id="@+id/etNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Notes"
+            android:lines="3"
+            android:gravity="top"
+            android:inputType="textMultiLine" />
+
+        <Button
+            android:id="@+id/btnSaveTrip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save trip" />
+
+    </LinearLayout>
+
+</ScrollView>
